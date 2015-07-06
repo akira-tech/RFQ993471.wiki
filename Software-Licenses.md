@@ -8,9 +8,9 @@ Team Akira used exclusively opensource and free of charge libraries and technolo
 * [Apache Cordova](http://cordova.apache.org/) - [Apache License 2.0](https://en.wikipedia.org/wiki/Apache_License)
 * [Phonegap](http://www.phonegap.com/) - [Apache License 2.0](https://en.wikipedia.org/wiki/Apache_License)
 * WAVE
-* jQuery
-* Bootstrap
-* Jenkins
+* [jQuery](http://jquery.com/) - [MIT](https://en.wikipedia.org/wiki/MIT_License)
+* [Bootstrap](http://getbootstrap.com/) - [MIT](https://en.wikipedia.org/wiki/MIT_License)
+* [Jenkins](http://jenkins-ci.org/) - [MIT](https://en.wikipedia.org/wiki/MIT_license)
 * Linux OS
 * Jasmine
 * Node.js
