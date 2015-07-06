@@ -62,7 +62,7 @@
 # Friday July 3rd:
 * Attendees:  Srini, Eli, Bill, Ryan
 * Agreed to focus on Pool Two for now.
-* Action item:  Andrey to reconfigure test/prototype server with AWS ECS to meet containerization requirement.
+* Action item:  Andrey to reconfigure test/prototype server with Docker to meet containerization requirement.
 
 # Monday July 6th:
 * Attendees:  Srini, Andrey, Bill, Ryan
