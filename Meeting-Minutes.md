@@ -1,5 +1,6 @@
 # Monday June 22nd:
 * Attendees:  Srini, Eli, Bill, Andrey, Josh
+* Discussion:  Which Pool(s) to go after
 * Action item:  add Github access for all team members
 * Action item:  Helmut needs to check in code to Github at least daily
 * Action item:  discussed feasibility of due date (24th)
@@ -29,8 +30,21 @@
 * Action item:  Other team members to provide input to Srini for Technical Approach Document
 
 # Monday June 29th:
+* Attendees:  Srini, Eli, Andrey, Bill, Josh
+* Discussed delay in government response to submitted questions
+* Action item:  Andrey to fix technical problem limiting access to test/prototype server
+* Discussed Technical Approach Document.
+* Action item:  Srini to produce revised Technical Approach Document by COB today.
+* Action item:  Josh to produce list of use cases by COB today.
 
 # Tuesday June 30th:
+* Attendees:  Srini, Eli, Andrey, Bill
+* Discussed requirements related to collaboration
+* Discussed labor categories and roles for team members
+* Action item:  Bill to look at using Jira Reports in support of several RFQ requirements
+* Action item:  Andrey to create a list of technologies we are using in our prototype
+* Action item:  Bill to create a list of licenses for each technology we are using in our prototype
+* Reviewed deliverables list for readiness status for potential submission tomorrow
 
 # Wednesday July 1st:
 
