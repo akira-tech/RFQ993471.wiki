@@ -11,6 +11,6 @@ Team Akira used exclusively opensource and free of charge libraries and technolo
 * [jQuery](http://jquery.com/) - [MIT](https://en.wikipedia.org/wiki/MIT_License)
 * [Bootstrap](http://getbootstrap.com/) - [MIT](https://en.wikipedia.org/wiki/MIT_License)
 * [Jenkins](http://jenkins-ci.org/) - [MIT](https://en.wikipedia.org/wiki/MIT_license)
-* [Linux OS](http://www.debian.org/) - [GPLv2](https://en.wikipedia.org/wiki/GPLv2)
+* [Linux](http://www.debian.org/) - [GPLv2](https://en.wikipedia.org/wiki/GPLv2)
 * [Jasmine](http://jasmine.github.io/) - [MIT](https://en.wikipedia.org/wiki/MIT_License)
 * [Node.js](https://nodejs.org/) - [MIT](https://en.wikipedia.org/wiki/MIT_License)
