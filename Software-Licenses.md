@@ -7,7 +7,7 @@ Team Akira used exclusively opensource and free of charge libraries and technolo
 * [MongoDB](https://www.mongodb.org/) - [GNU AGPL V3.0](https://gnu.org/licenses/agpl.html)
 * [Apache Cordova](http://cordova.apache.org/) - [Apache License 2.0](https://en.wikipedia.org/wiki/Apache_License)
 * [Phonegap](http://www.phonegap.com/) - [Apache License 2.0](https://en.wikipedia.org/wiki/Apache_License)
-* WAVE
+* [WAVE (Service)](http://wave.webaim.org/about) - [Terms of Use (free)](http://wave.webaim.org/about)
 * [jQuery](http://jquery.com/) - [MIT](https://en.wikipedia.org/wiki/MIT_License)
 * [Bootstrap](http://getbootstrap.com/) - [MIT](https://en.wikipedia.org/wiki/MIT_License)
 * [Jenkins](http://jenkins-ci.org/) - [MIT](https://en.wikipedia.org/wiki/MIT_license)
