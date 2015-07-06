@@ -5,8 +5,8 @@ Team Akira used exclusively opensource and free of charge libraries and technolo
 * [Docker](https://www.docker.com/) - [Apache License 2.0](https://en.wikipedia.org/wiki/Apache_License)
 * [Ansible](http://www.ansible.com/home) - [GNU General Public License](https://en.wikipedia.org/wiki/GNU_General_Public_License)
 * [MongoDB](https://www.mongodb.org/) - [GNU AGPL V3.0](https://gnu.org/licenses/agpl.html)
-* Cordova
-* Phonegap
+* [Apache Cordova](http://cordova.apache.org/) - [Apache License 2.0](https://en.wikipedia.org/wiki/Apache_License)
+* [Phonegap](http://www.phonegap.com/) - [Apache License 2.0](https://en.wikipedia.org/wiki/Apache_License)
 * WAVE
 * jQuery
 * Bootstrap
