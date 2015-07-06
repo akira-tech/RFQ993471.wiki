@@ -47,9 +47,25 @@
 * Reviewed deliverables list for readiness status for potential submission tomorrow
 
 # Wednesday July 1st:
+* Attendees:  Srini, Eli, Andrey, Bill, Ryan, Rich, Alex
+* Discussed which pool(s) we should go after and how we might do it
+* Discussed government's answers to questions and their impact to our work so far
+* Discussed project schedule in light of new due date (July 7th)
+* Action item:  Srini to attempt to locate additional resources needed to go after multiple pools
 
 # Thursday July 2nd:
+* Attendees:  Eli, Andrey, Bill, Ryan
+* Further discussion of additional answers provided by government earlier today
+* Action item:  Bill & Eli to meet this PM to finalize which pool(s) to go after
+* Action item:  Andrey to setup AWS Cloudwatch for continuous monitoring requirement.
 
 # Friday July 3rd:
+* Attendees:  Srini, Eli, Bill, Ryan
+* Agreed to focus on Pool Two for now.
+* Action item:  Andrey to reconfigure test/prototype server with AWS ECS to meet containerization requirement.
 
 # Monday July 6th:
+* Attendees:  Srini, Andrey, Bill, Ryan
+* Discussed additions to submission checklist created by Ryan
+* Action item:  Bill & Andrey to check in remaining documents from our submission checklist
+* Action item:  Eli & Bill to review Github in preparation for submission
