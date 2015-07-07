@@ -51,7 +51,7 @@ sudo docker exec -i -t CONTAINER_ID bash
 
 # Unit tests
 To run unit tests on the application, first follow the instructions above under "Installing/running the application as a GitHub clone" before executing the steps below.
-We used Jasmine for unit testing. [Npm, node.js](https://nodejs.org/download/), underscore and fs are required to run the rests:
+We used Jasmine for unit testing. [Npm, node.js](https://nodejs.org/download/), underscore and fs are required to execute the tests:
 ```sh
 npm install -g underscore fs
 cd tests
