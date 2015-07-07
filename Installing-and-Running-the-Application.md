@@ -13,7 +13,7 @@ meteor --production run --port 5000
 ```
 
 # Installing/running the application as an iOS app
-This only works on a Mac and requires the repository to be cloned as described above under "Installing/running the application as a GitHub clone".
+This only works on a Mac and requires the repository to be cloned as described above under *"Installing/running the application as a GitHub clone"*.
 After cloning the repo run the following commands:
 ```sh
 meteor install-sdk ios
@@ -27,7 +27,7 @@ meteor run ios-device
 and deploy the app from XCode
 
 # Installing/running the application as an Android App
-This requires the repository to be cloned as described above under "Installing/running the application as a GitHub clone".
+This requires the repository to be cloned as described above under *"Installing/running the application as a GitHub clone"*.
 Execute the following commands:
 ```sh
 meteor install-sdk android
@@ -52,7 +52,7 @@ sudo docker exec -i -t CONTAINER_ID bash
 *(Note that using docker attach is not very helpful here.)*
 
 # Unit tests
-To run unit tests on the application, first follow the instructions above under "Installing/running the application as a GitHub clone", before executing the steps below.
+To run unit tests on the application, first follow the instructions above under *"Installing/running the application as a GitHub clone"*, before executing the steps below.
 We used Jasmine for unit testing. [Npm, node.js](https://nodejs.org/download/), underscore and fs are required to execute the tests:
 ```sh
 npm install -g underscore fs
