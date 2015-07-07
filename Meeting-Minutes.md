@@ -2,7 +2,7 @@
 * Attendees:  Srini, Eli, Bill, Andrey, Josh
 * Discussion:  Which Pool(s) to go after
 * Action item:  team roster:
-  * B. Dorsey - team lead
+  * B. Dorsey - Team Lead
   * A. Mikhalchuk - Technical Architect, Backend Developer
   * H. Schmidt - Backend Developer
   * A. Velichko - Fron-end Develper
