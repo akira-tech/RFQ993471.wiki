@@ -47,7 +47,7 @@ You can also get shell access to the container with
 ```sh
 sudo docker exec -i -t CONTAINER_ID bash
 ```
-*(Note that using docker attach is not too helpful here)*
+*(Note that using docker attach is not too helpful here.)*
 
 # Unit tests
 To run unit tests on the application, first follow the instructions above under "Installing/running the application as a GitHub clone", before executing the steps below.
