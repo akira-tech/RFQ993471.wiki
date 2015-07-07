@@ -5,7 +5,7 @@
 This project demonstrates capabilities of Akira Technologies in developing applications using cutting-edge technologies and Agile methodology.
 The application we built uses data retrieved from open.fda.gov to visualize the word frequency in warning labels grouped by Route and Product Type categories and sorted by frequency of occurrence.
 The overall system architecture is presented on the following diagram:
-![Akira TEchnologies Agile BPA PoC Architecture](../doc/architecture/architecture.png)
+![Akira TEchnologies Agile BPA PoC Architecture](../../doc/architecture/architecture.png)
 
 ## Evaluation Criteria
 
