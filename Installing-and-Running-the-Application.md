@@ -51,7 +51,7 @@ sudo docker exec -i -t CONTAINER_ID bash
 
 # Unit tests
 
-We used Jasmine for unit testing. Npm, node.js, underscore and fs are required to run the rests:
+We used Jasmine for unit testing. [Npm, node.js](https://nodejs.org/download/), underscore and fs are required to run the rests:
 ```sh
 npm install -g underscore fs
 cd tests
