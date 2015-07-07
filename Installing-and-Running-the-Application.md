@@ -1,3 +1,5 @@
+# # The following describe the steps needed to install and run the application and unit tests in various environments. *(Where a specific sequence of steps is required, there is an explicit note about this. For example, the GitHub clone is needed for some environments.)*
+
 # Installing/running the application as a GitHub clone
 This approach requires meteor installed on your system:
 ```sh
@@ -47,7 +49,7 @@ You can also get shell access to the container with
 ```sh
 sudo docker exec -i -t CONTAINER_ID bash
 ```
-*(Note that using docker attach is not too helpful here.)*
+*(Note that using docker attach is not very helpful here.)*
 
 # Unit tests
 To run unit tests on the application, first follow the instructions above under "Installing/running the application as a GitHub clone", before executing the steps below.
