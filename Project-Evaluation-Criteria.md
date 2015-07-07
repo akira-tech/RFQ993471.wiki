@@ -55,7 +55,7 @@ Category 8 | DevOps Engineer:         | R. Lancia / A. Ertel
 
 ### F. Continuous integration system
 We use Jenkins as the continuous integration system: [http://agilebpa-ci.akira-tech.com:8080/](http://agilebpa-ci.akira-tech.com:8080/)
-[The CI system screenshots](/doc/continuous_integration) are also available in github.
+[The CI system screenshots](https://github.com/akira-tech/RFQ993471/blob/master/doc/continuous_integration) are also available in github.
 Upon successful build Jenkins runs Ansible to create docker image, push it to Docker HUB and then runs rolling deploy to the two application servers.
 
 ### G. Configuration management
@@ -68,7 +68,7 @@ For the configuration management and container orchestration we use Ansible+Dock
  * __AWS SNS__:event notifications
  * __AWS CloudTrail__: security and system changes monitoring
  * __CloudCheckr__: monitoring information aggregator
- [These screenshots provide a good idea of what kind of monitoring information we're getting from this powerful combination](/doc/continuous_monitoring).
+ [These screenshots provide a good idea of what kind of monitoring information we're getting from this powerful combination](https://github.com/akira-tech/RFQ993471/blob/master/doc/continuous_monitoring).
 
 ### I. Containerization
 We used [Docker](http://docker.com) for containerization.
@@ -82,7 +82,7 @@ In 2-3 minutes the application will become available at http://localhost:5000
 
 ### J. Iterative approach
 Because of the duration of this project being shorter than a typical Scrum sprint, we decided to use Kanban instead of Scrum.
-Jira, WebEx and Google docs were used as the main collaboration and management tools. The [meeting minutes](wiki/Meeting-Minutes) and [Jira reports](/doc/reports) are uploaded to Github.
+Jira, WebEx and Google docs were used as the main collaboration and management tools. The [meeting minutes](wiki/Meeting-Minutes) and [Jira reports](https://github.com/akira-tech/RFQ993471/blob/master/doc/reports) are uploaded to Github.
 
 ### K. Installation / Running the app
 There are multiple ways to install and run the application, all [explained in the Github Wiki](/wiki/Installing-and-Running-the-Application)
@@ -97,7 +97,7 @@ Please find the complete list of technologies and corresponding [licenses on the
 #### 508 Compliance
 
 We made sure this app is 508 compliant, fixed all related problems (including the contrast errors) and made the wordcloud content available to screenreaders.
-You have review the compliance with <a href="https://wave.webaim.org/toolbar/">Webaim WAVE Toolbar</a> (please do not use the online version), [screenshot is provided](/doc/508/508.png).
+You have review the compliance with <a href="https://wave.webaim.org/toolbar/">Webaim WAVE Toolbar</a> (please do not use the online version), [screenshot is provided](https://github.com/akira-tech/RFQ993471/blob/master/doc/508/508.png).
 
 #### REST API
   Our application both consumes and exposes data via REST interface:
