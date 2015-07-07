@@ -42,15 +42,15 @@ First follow the [Docker installation instructions](https://docs.docker.com/inst
 ```sh
 docker run -d -p 5000:3000 akiratech/rfq993471
 ```
-In 2-3 minutes the application will become available at http://localhost:5000
+In approximately 2-3 minutes, the application will become available at the URL: http://localhost:5000
 You can also get shell access to the container with
 ```sh
 sudo docker exec -i -t CONTAINER_ID bash
 ```
-(using docker attach is not too helpful here)
+*(Note that using docker attach is not too helpful here)*
 
 # Unit tests
-To run unit tests on the application, first follow the instructions above under "Installing/running the application as a GitHub clone" before executing the steps below.
+To run unit tests on the application, first follow the instructions above under "Installing/running the application as a GitHub clone", before executing the steps below.
 We used Jasmine for unit testing. [Npm, node.js](https://nodejs.org/download/), underscore and fs are required to execute the tests:
 ```sh
 npm install -g underscore fs
