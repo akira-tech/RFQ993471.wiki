@@ -1,8 +1,10 @@
+## The follow are minutes of Team Akira's daily agile meetings, which are part of the agile process used by Team Akira.
+
 # Monday June 22nd:
-* Attendees:  Srini, Eli, Bill, Andrey, Josh
+* Attendees:  Srini, Eli, Bill, Andrey, Josh, Helmut
 * Discussion:  Which Pool(s) to go after
 * Action item:  team roster:
-  * B. Dorsey - Team Lead
+  * B. Dorsey - Team/Project Lead
   * A. Mikhalchuk - Technical Architect, Backend Developer
   * H. Schmidt - Backend Developer
   * A. Velichko - Fron-end Develper
@@ -13,21 +15,20 @@
 * Action item:  discussed feasibility of due date (24th)
 
 # Tuesday June 23rd:
-* Attendees:  Srini, Eli, Bill, Andrey, Josh, Rich, Alex
+* Attendees:  Srini, Eli, Bill, Andrey, Josh, Rich, Alex, Helmut
 * Action item:  Andrey will setup Jira and access for each team member
 * Action item:  We will use Jira for managing all project stories
 * Discussed new due date (July 1st)
 
 # Wednesday June 24th:
-* Attendees:  Srini, Eli, Bill, Andrey, Josh, Rich, Alex
+* Attendees:  Srini, Eli, Bill, Andrey, Josh, Rich, Alex, Helmut
 * Action item:  Helmut to be warned about slow development pace
 * Action item:  Anjan to write draft of Technical Approach Document
 * Action item:  Rich and Alex to setup test server on AWS
 
 # Thursday June 25th:
-* Attendees:  Srini, Eli, Bill, Andrey, Josh, Rich, Alex
-* Action item:  Helmut to be terminated as our developer
-* Action item:  Andrey to take over as development roles
+* Attendees:  Srini, Eli, Bill, Andrey, Josh, Rich, Alex, Helmut
+* Action item:  Andrey to take over development roles from Helmut
 * Action item:  Technical Approach Draft due from Anjan by end of day today
 * Action item:  Rich and Alex to investigated using Jenkins for our continuous integration system
 
