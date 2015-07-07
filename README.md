@@ -17,35 +17,35 @@ Category 8 | DevOps Engineer:         | R. Lancia / A. Ertel
            | Project Coordinator      | B. Dorsey
            | Testing, reviews, misc   | E. Liang, R. Siebel, J. Coblentz, J. Phipps
 
-Akira uses dynamic task force groups gathered for a specific project.
-The project workforce participated in a brainstorm (Webex with followup emails) to form the idea of what we're going to implement.
+The project workforce participated in a brainstorm (Webex with followup emails) to generate the application idea.
 We wanted the idea to be relatively simple, dynamic, user-friendly and implementable with the cutting-edge technological stacks.
-We decided to implement as app retrieving data from http://open.fda.gov to visualize the word frequency in warning labels grouped by Route and Product Type categories and sorted by frequency of occurrence.
-This application allows users at a glace understand the prevaling subjects of concern among different types of drugs.
+We decided to implement an app retrieving data from http://open.fda.gov to visualize the word frequency in warning labels grouped by Route and Product Type categories and sorted by frequency of occurrence.
+This application allows users at a glace understand the prevailing subjects of concern among different types of drugs.
 
 We envisioned the following use cases:
 
 * __General User__:
-  - can access the word cloud to find prevalent issues or warnings listed in the warning section of the product labels
+  - quickly find prevalent issues or warnings listed in the warning section of the product labels
   - share one's findings with friends using downloadable .png or .svg file
 
 * __Researcher__:
-  - compare characterisitcs of different types of drugs
+  - compare characteristics of different types of drugs
   - download the term list (as a JSON file)
   - download the word cloud as an image (either .svg or .png) to include into a report
 
 * __Developer__:
   - consume the data displayed in the wordcloud via REST API for inclusion in one's software product.
 
-![Design Sketch](https://github.com/akira-tech/RFQ993471/blob/master/doc/thumbnails/1_sketch_tn.jpg)
-![Design Wirframe](https://github.com/akira-tech/RFQ993471/blob/master/doc/thumbnails/2_wireframe_tn.png)
-![Final Design](https://github.com/akira-tech/RFQ993471/blob/master/doc/thumbnails/3_design_2_tn.png)
+[![Design Sketch](https://github.com/akira-tech/RFQ993471/blob/master/doc/thumbnails/1_sketch_tn.jpg)](https://github.com/akira-tech/RFQ993471/blob/master/doc/design/1_sketch.jpg)
+[![Design Wirframe](https://github.com/akira-tech/RFQ993471/blob/master/doc/thumbnails/2_wireframe_tn.png)](https://github.com/akira-tech/RFQ993471/blob/master/doc/design/2_wireframe.png)
+[![Final Design](https://github.com/akira-tech/RFQ993471/blob/master/doc/thumbnails/3_design_2_tn.jpg)](https://github.com/akira-tech/RFQ993471/blob/master/doc/design/3_design_2.jpg)
+[![System Architecture Draft](https://github.com/akira-tech/RFQ993471/blob/master/doc/thumbnails/1_draft_tn.jpg)](https://github.com/akira-tech/RFQ993471/blob/master/doc/architecture/architecture.png)
 
 
 ## Development
 
 Duration of this project (before the amendments) was too short to effectively use Scrum.
-For this reason we proceeded with Kanban - an ideal Agile methodology for both short PoC and long-term maintenance projects.
+For this reason we proceeded with Kanban - an ideal Agile methodology for both short PoCs.
 
 In our process we were continually
 * collecting ideas via
@@ -113,4 +113,6 @@ The resulting prototype has the following characteristics:
 * Fully-responsive
 * Fully 508-compliant (note there are no errors and contrast errors, we also included the text version of the word cloud for JAWS and similar systems)
 
-You can learn more about our approach in [Github Wiki](https://github.com/akira-tech/RFQ993471/wiki), including the [instructions to install and run](https://github.com/akira-tech/RFQ993471/wiki/Installing-and-Running-the-Application) the application locally using various methods.
+You can learn more about our approach in [Github Wiki](https://github.com/akira-tech/RFQ993471/wiki).
+
+[Instructions to install and run](https://github.com/akira-tech/RFQ993471/wiki/Installing-and-Running-the-Application) the application locally using various methods.
