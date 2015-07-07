@@ -1,6 +1,6 @@
-# RFQ993471 - Agile BPA PoC for Pool 2
+# Agile BPA PoC for Pool 2 (RFQ993471)
 
-## Prototype URL
+## Prototype
 
 The prototype is available at [http://agilebpa.akira-tech.com](http://agilebpa.akira-tech.com)
 
@@ -17,45 +17,50 @@ Category 8 | DevOps Engineer:         | R. Lancia / A. Ertel
            | Project Coordinator      | B. Dorsey
            | Testing, reviews, misc   | E. Liang, R. Siebel, J. Coblentz, J. Phipps
 
-Akira uses dynamic task force groups gathered for a specific project and each group member typically participates in multiple projects.
-The project workforce than participated in a brainstorm (Webex with followup emails) to form the idea of what we're going to implement.
+Akira uses dynamic task force groups gathered for a specific project.
+The project workforce participated in a brainstorm (Webex with followup emails) to form the idea of what we're going to implement.
 We wanted the idea to be relatively simple, dynamic, user-friendly and implementable with the cutting-edge technological stacks.
-We decided to implement as app retrieving data from open.fda.gov to visualize the word frequency in warning labels grouped by Route and Product Type categories and sorted by frequency of occurrence.
-This application would allow users at a glace understand the prevaling subjects of concerns amoung different types of drugs.
+We decided to implement as app retrieving data from http://open.fda.gov to visualize the word frequency in warning labels grouped by Route and Product Type categories and sorted by frequency of occurrence.
+This application allows users at a glace understand the prevaling subjects of concern among different types of drugs.
 
-We envisioned the following use cases for this application:
+We envisioned the following use cases:
 
-* General User:
+* __General User__:
   - can access the word cloud to find prevalent issues or warnings listed in the warning section of the product labels
   - share one's findings with friends using downloadable .png or .svg file
 
-* Researcher:
-  - do exploratory research on a category or route.
+* __Researcher__:
+  - compare characterisitcs of different types of drugs
   - download the term list (as a JSON file)
-  - download the word cloud as an image (either .svg or .png) to include into a report for illustration purposes
+  - download the word cloud as an image (either .svg or .png) to include into a report
 
-* Developer: consume the data displayed in the wordcloud via REST API for inclusion in one's software product.
+* __Developer__:
+  - consume the data displayed in the wordcloud via REST API for inclusion in one's software product.
+
+![Design Sketch](https://github.com/akira-tech/RFQ993471/blob/master/doc/thumbnails/1_sketch_tn.jpg)
+![Design Wirframe](https://github.com/akira-tech/RFQ993471/blob/master/doc/thumbnails/2_wireframe_tn.png)
+![Final Design](https://github.com/akira-tech/RFQ993471/blob/master/doc/thumbnails/3_design_2_tn.png)
+
 
 ## Development
 
-Most our development projects use Scrum with 2-week iterations as the development process.
-However the duration of this project (before the amendments) was too short to effectively use Scrum.
+Duration of this project (before the amendments) was too short to effectively use Scrum.
 For this reason we proceeded with Kanban - an ideal Agile methodology for both short PoC and long-term maintenance projects.
 
 In our process we were continually
-* collectding ideas via
+* collecting ideas via
   - daily meetings ([see the notes](https://github.com/akira-tech/RFQ993471/wiki/Meeting-Minutes))
-  - usability tests
+  - [usability tests](https://github.com/akira-tech/RFQ993471/tree/master/doc/usability_test/2015062901)
   - discussions with people outside the project work team
 * converting the new ideas into Kanban stories in Jira ([see the project reports](https://github.com/akira-tech/RFQ993471/tree/master/doc/reports))
-* discussing, prioritizing and moving stories from the backlog to the production swimlane
+* discussing, prioritizing and moving stories from the backlog to the development swimlane
 * reevaluating the results the next day
 
 ## Architecture
 
 The resulting architecture is presented on the following diagram:
 
-![Akira TEchnologies Agile BPA PoC Architecture](https://github.com/akira-tech/RFQ993471/blob/master/doc/architecture/architecture.png)
+![Akira Technologies Agile BPA PoC Architecture](https://github.com/akira-tech/RFQ993471/blob/master/doc/architecture/architecture.png)
 
 ### Overall System
 
@@ -73,9 +78,9 @@ The resulting architecture is presented on the following diagram:
 
 * Each developer pushes the code to Github.
 * Upon every code push GitHub notifies [Jinkins Contiuous integration system](http://agilebpa-ci.akira-tech.com:8080) about the new code
-* Jenkins pulls the new code, runs the [Jasmine](http://jasmine.github.io/) [unit testing](/tests).
-  * If the tests are not successful Jenking notifies the commit author about the problems by email
-  * If the tests are successful Jenkins
+* Jenkins pulls the new code, runs [Jasmine](http://jasmine.github.io/) [unit testing](/tests).
+  * If tests fail Jenking notifies the commit author about the problems by email
+  * If tests succeed Jenkins
     * builds docker image
     * pushes it to [Docker Hub](https://registry.hub.docker.com/u/akiratech/rfq993471/)
     * runs [Ansible playbook](https://github.com/akira-tech/RFQ993471/blob/master/playbook.yml) to perform rolling deploy of the image from DockerHub to the two application server
@@ -83,9 +88,9 @@ The resulting architecture is presented on the following diagram:
 ### Data
 
 * User's HTTP request goes to the ELB
-* ELB balances the load between the two application servers using TCP protocol (we use websockets, so HTTP load balancing doesn't work in this case)
-* Each app server checks local cache for data availability. We use cache to reduce the number of calls to http://open.fda.gov and improve the performance. In this PoC we use MongoDB for chaching, though in all other projects we stick with either Redis of Memcached.
-* If the data is not in the cache a call is being made to https://api.fda.gov/drug/label.json?api_key=AKIRA_API_KEY&search=effective_time:[20130601+TO+20140731]+AND+_exists_:warnings&limit=100, data processed, returned to the client and cached
+* ELB balances the load between two application servers using
+* Each app server checks local cache for data availability. We use cache to reduce the number of calls to http://open.fda.gov and improve the performance. In this PoC we use MongoDB for chaching, though in all other projects we stick with Redis or Memcached.
+* If the data is not in the cache a call is made to https://api.fda.gov/drug/label.json?api_key=AKIRA_API_KEY&search=effective_time:[20130601+TO+20140731]+AND+_exists_:warnings&limit=100, data processed, returned to the client and cached
 * Data is returned to the user via Meteor collections (operating on top of websockets) and presented using D3.js
 * The application also exposes data via REST API: http://agilebpa.akira-tech.com/words-frequency.json](http://agilebpa.akira-tech.com/words-frequency.json
 
@@ -97,22 +102,13 @@ We use the following systems to provide continuous uptime, performance and secur
 * __AWS SNS__:event notifications
 * __AWS CloudTrail__: security and system changes monitoring
 * __CloudCheckr__: monitoring information aggregator
+
 [These screenshots provide a good idea of what kind of monitoring information we're getting from this powerful combination](/doc/continuous_monitoring).
 
 ## Application
 
 The resulting prototype has the following characteristics:
-* Uses vutting-edge technologies and approaches including, but not limited to 
-  * HTML5
-  * CSS3/Less
-  * Responsive design with Bootstrap
-  * jQuery
-  * Websockets - main browser-server communication protocol
-  * D3.js - for the wordcloud visualization
-  * REST API for consuming and exposing data
-  * Meteor - the main app platform
-  * MongoDB - for data caching (though we typically use Memcached or Redis for this type of caching)
-  * Cordova/Phonegap - for the mobile apps
+* Uses cutting-edge technologies and approaches including, but not limited to HTML5, CSS3, Less, Bootstrap, jQuery, Websockets, D3.js, REST, Meteor, MongoDB, Cordova/Phonegap
 * Runs in a web browser as well as an iOS or Android application
 * Fully-responsive
 * Fully 508-compliant (note there are no errors and contrast errors, we also included the text version of the word cloud for JAWS and similar systems)
