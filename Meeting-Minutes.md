@@ -2,11 +2,12 @@
 * Attendees:  Srini, Eli, Bill, Andrey, Josh
 * Discussion:  Which Pool(s) to go after
 * Action item:  team roster:
-  * B. Dorsey - tema lead
+  * B. Dorsey - team lead
   * A. Mikhalchuk - Technical Architect, Backend Developer
   * H. Schmidt - Backend Developer
   * A. Velichko - Fron-end Develper
   * R. Lancia - DevOps
+  * E.Liang, A.Ertel, R.Silber, J.Coblentz - usability tests, reviews, misc
 * Action item:  add Github access for all team members
 * Action item:  Helmut needs to check in code to Github at least daily
 * Action item:  discussed feasibility of due date (24th)
