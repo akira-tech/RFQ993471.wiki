@@ -1,4 +1,4 @@
-#### As a github clone
+# As a github clone
 This approach requires meteor installed on your system:
 ```sh
 curl https://install.meteor.com | /bin/sh
@@ -10,7 +10,7 @@ cd RFQ993471
 meteor --production run --port 5000
 ```
 
-##### As an iOS app
+# As an iOS app
 This only works on a Mac and requires the repository to be cloned as described above.
 After cloning the repo run the following commands:
 ```sh
@@ -24,7 +24,7 @@ meteor run ios-device
 ```  
 and deploy the app from XCode
 
-##### As an Android App
+# As an Android App
 This requires the repository to be cloned as described above.
 Execute the following commands:
 ```sh
@@ -37,7 +37,7 @@ This will run the application in the emulator. If you want to run it on a physic
 meteor run android-device
 ```
 
-#### As a docker container
+# As a docker container
 You need to follow the [Docker installation instructions](https://docs.docker.com/installation/) first. Then you can run the application with the following command:
 ```sh
 docker run -d -p 5000:3000 akiratech/rfq993471
@@ -48,3 +48,12 @@ You can also get shell access to the container with
 sudo docker exec -i -t CONTAINER_ID bash
 ```
 (using docker attach is not too helpful here)
+
+# Unit tests
+
+We used Jasmine for unit testing. Npm, node.js, underscore and fs are required to run the rests:
+```sh
+npm install -g underscore fs
+cd tests
+jasmine
+```
